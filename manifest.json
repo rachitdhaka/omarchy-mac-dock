@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "rachitdhaka.dock",
+  "name": "Mac Dock",
+  "version": "1.0.0",
+  "author": "rachitdhaka",
+  "description": "A macOS-style look for the Omarchy dock",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "MacDock.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.dock"
+  }
+}
